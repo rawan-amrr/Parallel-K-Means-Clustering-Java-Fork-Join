@@ -1,10 +1,10 @@
-
 package com.parallelkmeans.initialization;
 
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Random;
+import java.util.Arrays;
 
 import com.parallelkmeans.model.Point;
 import com.parallelkmeans.model.Centroid;
@@ -50,6 +50,18 @@ public class RandomInitialization implements InitializationStrategy {
                     "All points must have the same dimensions."
                 );
             }
+        }
+
+
+        long uniquePoints = points.stream()
+                .map(point -> Arrays.toString(point.getCoordinates()))
+                .distinct()
+                .count();
+
+        if (k > uniquePoints) {
+            throw new IllegalArgumentException(
+                "K cannot exceed the number of unique points."
+            );
         }
 
         List<Point> shuffledPoints = new ArrayList<>(points);
