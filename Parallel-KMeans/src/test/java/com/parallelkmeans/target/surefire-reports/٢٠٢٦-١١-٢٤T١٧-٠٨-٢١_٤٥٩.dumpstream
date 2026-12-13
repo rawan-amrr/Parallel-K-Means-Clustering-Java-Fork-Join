@@ -1,5 +1,0 @@
-# Created at ٢٠٢٦-١١-٢٤T١٧:٠٨:٢١.٧٥٠
-Boot Manifest-JAR contains absolute paths in classpath 'D:\HASEBAT\projects\parallel_processing\Parallel-KMeans\target\test-classes'
-Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
-'other' has different root
-
